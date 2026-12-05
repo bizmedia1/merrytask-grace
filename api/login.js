@@ -5,7 +5,7 @@ const crypto = require("crypto");
 const { promisify } = require("util");
 
 const scrypt = promisify(crypto.scrypt);
-
+ 
 const {
   readJSON,
   writeJSON
